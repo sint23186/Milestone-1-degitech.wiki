@@ -1,0 +1,6 @@
+Welcome to the Milestone-1-degitech wiki!
+Speeding ticket algorithm 
+'set a max speed variable 
+'ask user for their own speed
+'if user speed is over speed variable ...
+'if not ...
